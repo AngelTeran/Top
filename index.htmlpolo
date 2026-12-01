@@ -1,0 +1,17 @@
+<:DOCTYPEhtml></:DOCTYPEhtml>
+<html long = "es">
+<head></head>
+  <metachorset = "UTF-8">
+  <title>TOP</title<</title>
+</head>
+<body></body>
+    <h1>bienvenido a la pagina de compras</h1></h1>
+    <h2> de TOP</h2></h2>
+    <P>Somos un equipo de estudiantes del colegio enrique arreguin del 5to semestre.</P></P>
+    <P>Angel Teran es el encargado de organizar a los del equipo y guiarlos </P></P>
+    <P>Valentina Osuna es el animo del equipo y el apoyo de los demas </P></P>
+    <P> Luis Polo se centra en dar su esfuerzo y tambien apoyar en lo que necesite</P></P>
+    <button type="button"onclick="">registrarse</button>button>
+    <buttontype="button"onclick"">inicia sesion</buttontype>button>
+  </body>
+  </html>
